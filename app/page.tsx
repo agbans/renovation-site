@@ -1,3 +1,5 @@
+'use client'
+
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import ONas from './components/ONas'
@@ -14,13 +16,13 @@ export default function Home() {
     <main>
       <Navbar />
       <Hero />
-      <ONas />
-      <DlaczegoMy />
+      <div id="o-nas"><ONas /></div>
+      <div id="dlaczego-my"><DlaczegoMy /></div>
       <CTABanner />
-      <Oferta />
+      <div id="oferta"><Oferta /></div>
       <JakDzialamy />
-      <Realizacje />
-      <Kontakt />
+      <div id="realizacje"><Realizacje /></div>
+      <div id="kontakt"><Kontakt /></div>
       <Footer />
     </main>
   )
