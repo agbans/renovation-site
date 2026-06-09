@@ -23,7 +23,7 @@ export default function Oferta() {
   }, [])
 
   return (
-    <section ref={ref} id="oferta" style={{
+    <section ref={ref} style={{
       backgroundColor: 'var(--off-white)',
       padding: 'clamp(60px, 10vw, 120px) clamp(20px, 5vw, 60px)',
     }}>

@@ -52,7 +52,7 @@ export default function DlaczegoMy() {
   }, [])
 
   return (
-    <section ref={ref} id="dlaczego-my" style={{
+    <section ref={ref} style={{
       backgroundColor: 'var(--dark-blue)',
       padding: 'clamp(60px, 10vw, 120px) clamp(20px, 5vw, 60px)',
     }}>
