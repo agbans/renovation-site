@@ -9,10 +9,6 @@ export default function Hero() {
     setLoaded(true)
   }, [])
 
-  const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
-  }
-
   return (
     <section style={{
       position: 'relative',
@@ -89,55 +85,34 @@ export default function Hero() {
         </p>
 
         <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <button
-            onClick={() => scrollTo('oferta')}
-            style={{
-              backgroundColor: 'var(--yellow)',
-              color: 'var(--text-dark)',
-              padding: 'clamp(12px, 2vw, 16px) clamp(24px, 4vw, 36px)',
-              borderRadius: '30px',
-              fontSize: 'clamp(15px, 2vw, 17px)',
-              fontWeight: 600,
-              border: 'none',
-              cursor: 'pointer',
-              transition: 'transform 0.2s ease, box-shadow 0.2s ease',
-            }}
-            onMouseEnter={e => {
-              e.currentTarget.style.transform = 'scale(1.05)'
-              e.currentTarget.style.boxShadow = '0 8px 30px rgba(241,224,73,0.4)'
-            }}
-            onMouseLeave={e => {
-              e.currentTarget.style.transform = 'scale(1)'
-              e.currentTarget.style.boxShadow = 'none'
-            }}
-          >
+          <a href="#oferta" style={{
+            backgroundColor: 'var(--yellow)',
+            color: 'var(--text-dark)',
+            padding: 'clamp(12px, 2vw, 16px) clamp(24px, 4vw, 36px)',
+            borderRadius: '30px',
+            fontSize: 'clamp(15px, 2vw, 17px)',
+            fontWeight: 600,
+            display: 'inline-block',
+            cursor: 'pointer',
+            transition: 'transform 0.2s ease',
+          }}>
             Nasza Oferta →
-          </button>
+          </a>
 
-          <button
-            onClick={() => scrollTo('dlaczego-my')}
-            style={{
-              backgroundColor: 'transparent',
-              color: 'white',
-              padding: 'clamp(12px, 2vw, 16px) clamp(24px, 4vw, 36px)',
-              borderRadius: '30px',
-              fontSize: 'clamp(15px, 2vw, 17px)',
-              fontWeight: 600,
-              border: '2px solid rgba(255,255,255,0.4)',
-              cursor: 'pointer',
-              transition: 'all 0.2s ease',
-            }}
-            onMouseEnter={e => {
-              e.currentTarget.style.borderColor = 'white'
-              e.currentTarget.style.backgroundColor = 'rgba(255,255,255,0.1)'
-            }}
-            onMouseLeave={e => {
-              e.currentTarget.style.borderColor = 'rgba(255,255,255,0.4)'
-              e.currentTarget.style.backgroundColor = 'transparent'
-            }}
-          >
+          <a href="#dlaczego-my" style={{
+            backgroundColor: 'transparent',
+            color: 'white',
+            padding: 'clamp(12px, 2vw, 16px) clamp(24px, 4vw, 36px)',
+            borderRadius: '30px',
+            fontSize: 'clamp(15px, 2vw, 17px)',
+            fontWeight: 600,
+            border: '2px solid rgba(255,255,255,0.4)',
+            display: 'inline-block',
+            cursor: 'pointer',
+            transition: 'all 0.2s ease',
+          }}>
             Dlaczego My?
-          </button>
+          </a>
         </div>
       </div>
 
