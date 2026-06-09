@@ -9,6 +9,10 @@ export default function Hero() {
     setLoaded(true)
   }, [])
 
+  const scrollTo = (id: string) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+  }
+
   return (
     <section style={{
       position: 'relative',
@@ -85,12 +89,8 @@ export default function Hero() {
         </p>
 
         <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
-          
-            href="#oferta"
-            onClick={e => {
-              e.preventDefault()
-              document.getElementById('oferta')?.scrollIntoView({ behavior: 'smooth' })
-            }}
+          <button
+            onClick={() => scrollTo('oferta')}
             style={{
               backgroundColor: 'var(--yellow)',
               color: 'var(--text-dark)',
@@ -98,9 +98,9 @@ export default function Hero() {
               borderRadius: '30px',
               fontSize: 'clamp(15px, 2vw, 17px)',
               fontWeight: 600,
-              transition: 'transform 0.2s ease, box-shadow 0.2s ease',
-              display: 'inline-block',
+              border: 'none',
               cursor: 'pointer',
+              transition: 'transform 0.2s ease, box-shadow 0.2s ease',
             }}
             onMouseEnter={e => {
               e.currentTarget.style.transform = 'scale(1.05)'
@@ -112,14 +112,10 @@ export default function Hero() {
             }}
           >
             Nasza Oferta →
-          </a>
+          </button>
 
-          
-            href="#dlaczego-my"
-            onClick={e => {
-              e.preventDefault()
-              document.getElementById('dlaczego-my')?.scrollIntoView({ behavior: 'smooth' })
-            }}
+          <button
+            onClick={() => scrollTo('dlaczego-my')}
             style={{
               backgroundColor: 'transparent',
               color: 'white',
@@ -128,9 +124,8 @@ export default function Hero() {
               fontSize: 'clamp(15px, 2vw, 17px)',
               fontWeight: 600,
               border: '2px solid rgba(255,255,255,0.4)',
-              transition: 'all 0.2s ease',
-              display: 'inline-block',
               cursor: 'pointer',
+              transition: 'all 0.2s ease',
             }}
             onMouseEnter={e => {
               e.currentTarget.style.borderColor = 'white'
@@ -142,7 +137,7 @@ export default function Hero() {
             }}
           >
             Dlaczego My?
-          </a>
+          </button>
         </div>
       </div>
 
