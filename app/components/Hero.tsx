@@ -17,7 +17,6 @@ export default function Hero() {
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
-      overflow: 'hidden',
       backgroundColor: 'var(--dark-blue)',
     }}>
       <img
