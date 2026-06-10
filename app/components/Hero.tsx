@@ -42,8 +42,19 @@ export default function Hero() {
       }} />
 
       <div style={{
-        position: 'relative',
+        position: 'absolute',
+        bottom: 0,
+        left: 0,
+        right: 0,
+        height: '150px',
+        background: 'linear-gradient(to bottom, transparent, white)',
         zIndex: 2,
+        pointerEvents: 'none',
+      }} />
+
+      <div style={{
+        position: 'relative',
+        zIndex: 5,
         textAlign: 'center',
         padding: '0 clamp(20px, 5vw, 80px)',
         maxWidth: '800px',
@@ -83,7 +94,7 @@ export default function Hero() {
           Solidnie, terminowo, bez niespodzianek.
         </p>
 
-        <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap', position: 'relative', zIndex: 10 }}>
+        <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
           <a href="#oferta" style={{
             backgroundColor: 'var(--yellow)',
             color: 'var(--text-dark)',
@@ -114,16 +125,6 @@ export default function Hero() {
           </a>
         </div>
       </div>
-
-      <div style={{
-        position: 'absolute',
-        bottom: 0,
-        left: 0,
-        right: 0,
-        height: '150px',
-        background: 'linear-gradient(to bottom, transparent, white)',
-        zIndex: 3,
-      }} />
     </section>
   )
 }
