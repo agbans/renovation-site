@@ -83,7 +83,7 @@ export default function Hero() {
           Solidnie, terminowo, bez niespodzianek.
         </p>
 
-        <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap', position: 'relative', zIndex: 10 }}>
           <a href="#oferta" style={{
             backgroundColor: 'var(--yellow)',
             color: 'var(--text-dark)',
